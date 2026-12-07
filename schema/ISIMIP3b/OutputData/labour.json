@@ -1,7 +1,7 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
   "$id": "https://protocol.isimip.org/schema/schema/ISIMIP3b/OutputData/labour.yaml",
-  "commit": "d9493209724abe6439a14393b67c96626d309587",
+  "commit": "8e0f95265f28c6f617706c9df36aa4dc0d500b54",
   "type": "object",
   "required": [
     "specifiers"
@@ -27,10 +27,10 @@
         "climate_forcing": {
           "type": "string",
           "enum": [
-            "mpi-esm1-2-hr",
             "ukesm1-0-ll",
             "ipsl-cm6a-lr",
             "mri-esm2-0",
+            "mpi-esm1-2-hr",
             "gfdl-esm4"
           ]
         },
@@ -44,20 +44,20 @@
         "climate_scenario": {
           "type": "string",
           "enum": [
-            "historical",
-            "ssp370",
+            "picontrol",
             "ssp126",
+            "ssp370",
             "ssp585",
-            "picontrol"
+            "historical"
           ]
         },
         "soc_scenario": {
           "type": "string",
           "enum": [
             "2015soc",
+            "2015soc-from-histsoc",
             "histsoc",
-            "1850soc",
-            "2015soc-from-histsoc"
+            "1850soc"
           ]
         },
         "sens_scenario": {
@@ -70,30 +70,30 @@
         "variable": {
           "type": "string",
           "enum": [
+            "labeff",
             "labprod",
-            "labsupp",
-            "labeff"
+            "labsupp"
           ]
         },
         "region": {
           "type": "string",
           "enum": [
-            "global",
             "along-track",
+            "global",
             "europe"
           ]
         },
         "time_step": {
           "type": "string",
           "enum": [
+            "fixed",
+            "3hr",
+            "hourly",
+            "monthly",
+            "annual",
             "6hr",
             "daily",
-            "3hr",
-            "monthly",
-            "hourly",
-            "2hr",
-            "annual",
-            "fixed"
+            "2hr"
           ]
         },
         "start_year": {
