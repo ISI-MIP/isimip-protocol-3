@@ -1,0 +1,258 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://protocol.isimip.org/schema/schema/ISIMIP3b/OutputData/water_quality.yaml",
+  "commit": "d9493209724abe6439a14393b67c96626d309587",
+  "type": "object",
+  "required": [
+    "specifiers"
+  ],
+  "properties": {
+    "specifiers": {
+      "type": "object",
+      "required": [
+        "model",
+        "climate_forcing",
+        "climate_scenario",
+        "soc_scenario",
+        "sens_scenario",
+        "variable",
+        "station",
+        "time_step"
+      ],
+      "properties": {
+        "model": {
+          "type": "string"
+        },
+        "climate_forcing": {
+          "type": "string",
+          "enum": [
+            "mpi-esm1-2-hr",
+            "ukesm1-0-ll",
+            "ipsl-cm6a-lr",
+            "mri-esm2-0",
+            "gfdl-esm4"
+          ]
+        },
+        "detrending": {
+          "type": "string",
+          "enum": [
+            "detrended",
+            "observed"
+          ]
+        },
+        "climate_scenario": {
+          "type": "string",
+          "enum": [
+            "historical",
+            "ssp370",
+            "ssp126",
+            "ssp585",
+            "picontrol"
+          ]
+        },
+        "soc_scenario": {
+          "type": "string",
+          "enum": [
+            "2015soc",
+            "histsoc",
+            "1850soc",
+            "2015soc-from-histsoc"
+          ]
+        },
+        "sens_scenario": {
+          "type": "string",
+          "enum": [
+            "2015co2",
+            "default"
+          ]
+        },
+        "variable": {
+          "type": "string",
+          "enum": [
+            "tdn",
+            "tdp",
+            "bod",
+            "tcs",
+            "map",
+            "don",
+            "pp",
+            "din",
+            "tds",
+            "dcl",
+            "as",
+            "dop",
+            "triver",
+            "nap",
+            "tn",
+            "fcol",
+            "dip",
+            "gly",
+            "tp",
+            "mip",
+            "pn",
+            "crypto"
+          ]
+        },
+        "station": {
+          "type": "string",
+          "enum": [
+            "femundsenden",
+            "haugland",
+            "polmak",
+            "viksvatnhestadfjorden",
+            "krinsvatn",
+            "hersvikvatn",
+            "halledalsvatn",
+            "saeternbekken",
+            "oeyendf",
+            "fura",
+            "jaegervatn",
+            "veahkkavaiesjokka",
+            "eggedal",
+            "hoelen",
+            "grunnfoss",
+            "dishon",
+            "jordan",
+            "koulikoro",
+            "nautsundvatn",
+            "louth",
+            "veravatn",
+            "cuntan",
+            "fetvatn",
+            "khartoum",
+            "austenaa",
+            "lenglingen",
+            "halsnes",
+            "trillo",
+            "myrkdalsvatn",
+            "drivavrisefoss",
+            "ossjoeen",
+            "hoerte",
+            "mevatnet",
+            "gjuvvatn",
+            "narsjoe",
+            "ulleboeelv",
+            "alton",
+            "atnasjoe",
+            "landbru",
+            "eggafoss",
+            "coarveij",
+            "oksfjordvatn",
+            "lislefjoedd",
+            "osenelv",
+            "hovefoss",
+            "dalsboevatn",
+            "lillerostavatn",
+            "karpelva",
+            "lokoja",
+            "almourol",
+            "dillfoss",
+            "hoeggaasbru",
+            "masi",
+            "stortorp",
+            "jogla",
+            "grovaai",
+            "oeyungen",
+            "gaaslandsvatn",
+            "tora",
+            "tekra",
+            "farakka",
+            "unsetaaa",
+            "lobith",
+            "manndalenbru",
+            "tangnaihai",
+            "junkerdalselv",
+            "sneisvatn",
+            "stolb",
+            "dalavatn",
+            "helleland",
+            "trangen",
+            "dire",
+            "aardal",
+            "etna",
+            "storvatn",
+            "gjuvaa",
+            "bulken",
+            "wien-nussdorf",
+            "oevstevatnlitlevatnet",
+            "skogsfjordvatn",
+            "tannsvatn",
+            "farstadelvavfarstad",
+            "myglevatn",
+            "el-diem",
+            "vassvatn",
+            "sundbyfoss",
+            "laksaabru",
+            "nervoll",
+            "buvatn",
+            "ytrefiskeloesvatn",
+            "gjerstad",
+            "dupuly",
+            "krokenelv",
+            "floresta",
+            "roeykenes",
+            "brekkebru",
+            "reinsnosvatn",
+            "sogndalsvatn",
+            "jordbrufjell",
+            "tingvatn",
+            "soegne",
+            "tollaaga",
+            "arctic-red-river",
+            "fustvatn",
+            "jondalselv",
+            "vistdal",
+            "hoegfoss",
+            "oevrevatn",
+            "borgaai",
+            "djupevad",
+            "fiskum",
+            "gryta",
+            "lombola",
+            "knappom",
+            "hermon",
+            "meshushim",
+            "skarsvatn",
+            "rosten",
+            "salsvatn",
+            "moeskaskolandsvatnet",
+            "refsvatn",
+            "krestovski",
+            "stordalsvatn",
+            "bjoernegaardssvingen",
+            "tossaye",
+            "murusjoe",
+            "engeren",
+            "engsetvatn",
+            "dyrdalsvatn",
+            "kraakfoss",
+            "sao-paulo-de-olivenca",
+            "kjeldstadigarbergelva",
+            "langvatn",
+            "tarbela",
+            "hoelervatn"
+          ]
+        },
+        "time_step": {
+          "type": "string",
+          "enum": [
+            "6hr",
+            "daily",
+            "3hr",
+            "monthly",
+            "hourly",
+            "2hr",
+            "annual",
+            "fixed"
+          ]
+        },
+        "start_year": {
+          "type": "number"
+        },
+        "end_year": {
+          "type": "number"
+        }
+      }
+    }
+  }
+}

@@ -1,7 +1,7 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
   "$id": "https://protocol.isimip.org/schema/schema/ISIMIP3b/OutputData/biodiversity.yaml",
-  "commit": "475bf42d2baaaf0202b28ff4012612f128a51d8f",
+  "commit": "d9493209724abe6439a14393b67c96626d309587",
   "type": "object",
   "required": [
     "specifiers"
@@ -28,9 +28,9 @@
           "type": "string",
           "enum": [
             "mpi-esm1-2-hr",
-            "mri-esm2-0",
-            "ipsl-cm6a-lr",
             "ukesm1-0-ll",
+            "ipsl-cm6a-lr",
+            "mri-esm2-0",
             "gfdl-esm4"
           ]
         },
@@ -44,27 +44,27 @@
         "climate_scenario": {
           "type": "string",
           "enum": [
+            "historical",
             "ssp370",
-            "ssp585",
             "ssp126",
-            "picontrol",
-            "historical"
+            "ssp585",
+            "picontrol"
           ]
         },
         "soc_scenario": {
           "type": "string",
           "enum": [
-            "1850soc",
-            "ssp126soc-adapt",
-            "ssp585soc-noadapt",
-            "2015soc-from-histsoc",
-            "ssp370soc-adapt",
             "2015soc",
-            "ssp370soc-noadapt",
+            "ssp585soc-noadapt",
             "ssp585soc-adapt",
             "nat",
             "ssp126soc-noadapt",
-            "histsoc"
+            "ssp126soc-adapt",
+            "ssp370soc-noadapt",
+            "2015soc-from-histsoc",
+            "ssp370soc-adapt",
+            "histsoc",
+            "1850soc"
           ]
         },
         "sens_scenario": {
@@ -76,29 +76,29 @@
         "variable": {
           "type": "string",
           "enum": [
-            "mammalprob",
-            "mammalpbuffer",
             "birdprob",
-            "reptileprob",
-            "birdbuff",
-            "amphibianbuff",
-            "birdocc",
+            "reptileoccbuff",
+            "mammalocc",
+            "amphibianocc",
+            "cellarea",
+            "birdoccbuff",
+            "amphibianoccbuff",
             "reptilebuff",
             "landfrac",
-            "mammaloccbuff",
-            "amphibianoccbuff",
-            "birdoccbuff",
-            "amphibianpbuffer",
-            "reptileoccbuff",
-            "birdpbuffer",
-            "mammalocc",
-            "reptileocc",
-            "cellarea",
             "reptilepbuffer",
-            "contfrac",
-            "amphibianocc",
             "amphibianprob",
-            "mammalbuff"
+            "reptileocc",
+            "contfrac",
+            "mammalbuff",
+            "birdocc",
+            "reptileprob",
+            "mammalpbuffer",
+            "amphibianbuff",
+            "birdpbuffer",
+            "mammaloccbuff",
+            "amphibianpbuffer",
+            "mammalprob",
+            "birdbuff"
           ]
         },
         "region": {
@@ -112,15 +112,15 @@
         "time_step": {
           "type": "string",
           "enum": [
-            "2hr",
             "6hr",
+            "daily",
+            "3hr",
+            "monthly",
+            "hourly",
+            "2hr",
             "annual",
             "fixed",
-            "30year-mean",
-            "monthly",
-            "3hr",
-            "daily",
-            "hourly"
+            "30year-mean"
           ]
         },
         "start_year": {
