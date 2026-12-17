@@ -1,7 +1,7 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
   "$id": "https://protocol.isimip.org/schema/schema/ISIMIP3b/OutputData/agriculture.yaml",
-  "commit": "a06896475d50bdc3cfd65b6e99d3cf2c9d108af4",
+  "commit": "2be9ee46201895064015d95c911b996ed3e4797c",
   "type": "object",
   "required": [
     "specifiers"
@@ -31,9 +31,9 @@
           "enum": [
             "ukesm1-0-ll",
             "gfdl-esm4",
-            "mri-esm2-0",
+            "mpi-esm1-2-hr",
             "ipsl-cm6a-lr",
-            "mpi-esm1-2-hr"
+            "mri-esm2-0"
           ]
         },
         "bias_adjustment": {
@@ -46,11 +46,11 @@
         "climate_scenario": {
           "type": "string",
           "enum": [
-            "picontrol",
-            "historical",
+            "ssp585",
             "ssp126",
-            "ssp370",
-            "ssp585"
+            "historical",
+            "picontrol",
+            "ssp370"
           ]
         },
         "soc_scenario": {
@@ -58,76 +58,76 @@
           "enum": [
             "ssp370soc-adapt",
             "ssp126soc-noadapt",
+            "ssp585soc-adapt",
             "2015soc-from-histsoc",
-            "2015soc",
-            "ssp585soc-noadapt",
-            "ssp126soc-adapt",
-            "ssp370soc-noadapt",
             "1850soc",
             "histsoc",
-            "ssp585soc-adapt"
+            "ssp370soc-noadapt",
+            "2015soc",
+            "ssp126soc-adapt",
+            "ssp585soc-noadapt"
           ]
         },
         "sens_scenario": {
           "type": "string",
           "enum": [
-            "2015fert",
             "2015gs",
-            "2015co2",
+            "2015fert",
             "fullfert",
-            "default",
-            "ggcmifert"
+            "ggcmifert",
+            "2015co2",
+            "default"
           ]
         },
         "variable": {
           "type": "string",
           "enum": [
-            "initrcum",
-            "plantyear",
-            "nincum",
-            "evapcum",
-            "nlosscum",
-            "soilmoist",
-            "harvyear",
+            "yield",
             "nupcum",
             "nleachcum",
             "anthday",
-            "pirnreqcum",
-            "matyday",
+            "nincum",
+            "evapcum",
+            "plantyear",
             "plantday",
+            "pirnreqcum",
+            "harvyear",
             "biom",
-            "yield"
+            "initrcum",
+            "nlosscum",
+            "soilmoist",
+            "matyday"
           ]
         },
         "crop": {
           "type": "string",
           "enum": [
-            "whe",
-            "pea",
-            "mis",
-            "mil",
-            "bea",
-            "soy",
-            "pop",
-            "pot",
-            "sgc",
             "bar",
-            "sor",
+            "soy",
+            "ri2",
+            "cas",
+            "cot",
+            "mis",
+            "ri1",
+            "pea",
+            "pop",
             "sgb",
             "mgr",
-            "swh",
-            "ric",
-            "rap",
+            "pot",
+            "mil",
+            "bea",
             "mai",
+            "nut",
             "wwh",
-            "sun",
+            "rap",
             "rye",
-            "cas",
-            "ri2",
-            "ri1",
+            "sun",
+            "sor",
+            "ric",
             "euc",
-            "cot",
-            "nut"
+            "swh",
+            "sgc",
+            "whe"
           ]
         },
         "irrigation": {
@@ -140,24 +140,24 @@
         "region": {
           "type": "string",
           "enum": [
+            "global",
             "europe",
-            "along-track",
-            "global"
+            "along-track"
           ]
         },
         "time_step": {
           "type": "string",
           "enum": [
-            "hourly",
-            "daily",
-            "monthly",
-            "6hr",
-            "2hr",
-            "3hr",
-            "annual",
             "monthly-gs",
             "fixed",
-            "annual-gs"
+            "annual",
+            "2hr",
+            "hourly",
+            "annual-gs",
+            "3hr",
+            "monthly",
+            "6hr",
+            "daily"
           ]
         },
         "start_year": {
